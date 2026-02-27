@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <a class="brand" href="#">ShopLogo</a>
+        <nav class="nav-links">
+          <a href="#categories">Categories</a>
+          <a href="#latest">Latest</a>
+          <a href="#features">Features</a>
+        </nav>
+        <div class="nav-actions">
+          <input class="search" type="search" placeholder="Search products...">
+          <button class="icon-button"></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Sliders -->
+    <section class="hero-slider" aria-label="Promotions">
+      <div class="slides">
+        <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=1600&auto=format&fit=crop')">
+          <div class="slide-content">
+            <h1>Spring Collection</h1>
+            <p>New arrivals - limited time offer</p>
+            <a class="btn" href="#latest">Shop Now</a>
+          </div>
+        </div>
+        <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1526178619083-2e5b4c2f0b2b?q=80&w=1600&auto=format&fit=crop')">
+          <div class="slide-content">
+            <h1>Outdoor Essentials</h1>
+            <p>Gear up for adventure</p>
+            <a class="btn" href="#categories">Explore</a>
+          </div>
+        </div>
+      </div>
+      <button class="slider-btn prev" aria-label="Previous slide"></button>
+      <button class="slider-btn next" aria-label="Next slide"></button>
+    </section>
+
+    <!-- Shop by Category -->
+    <section id="categories" class="categories container">
+      <h2>Shop by Category</h2>
+      <div class="category-row">
+        <div class="category-card">Electronics</div>
+        <div class="category-card">Home</div>
+        <div class="category-card">Fashion</div>
+        <div class="category-card">Sports</div>
+        <div class="category-card">Beauty</div>
+      </div>
+    </section>
+
+    <!-- Latest Products -->
+    <section id="latest" class="latest-products container">
+      <h2>Latest Products</h2>
+      <div class="products-grid">
+        <article class="product">
+          <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1542293787938-c9e299b8802d?q=80&w=800&auto=format&fit=crop')"></div>
+          <h3>Wireless Headphones</h3>
+          <p class="price">$99</p>
+        </article>
+        <article class="product">
+          <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?q=80&w=800&auto=format&fit=crop')"></div>
+          <h3>Stylish Chair</h3>
+          <p class="price">$149</p>
+        </article>
+        <article class="product">
+          <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800&auto=format&fit=crop')"></div>
+          <h3>Running Shoes</h3>
+          <p class="price">$79</p>
+        </article>
+        <article class="product">
+          <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=800&auto=format&fit=crop')"></div>
+          <h3>Skincare Set</h3>
+          <p class="price">$39</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="features container">
+      <h2>Why Shop With Us</h2>
+      <div class="feature-row">
+        <div class="feature">
+          <div class="icon">🚚</div>
+          <h4>Free Shipping</h4>
+          <p>On orders over $50</p>
+        </div>
+        <div class="feature">
+          <div class="icon">🔒</div>
+          <h4>Secure Payment</h4>
+          <p>Trusted checkout</p>
+        </div>
+        <div class="feature">
+          <div class="icon">⭐</div>
+          <h4>Top Rated</h4>
+          <p>Quality guaranteed</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-col">
+          <h4>About</h4>
+          <p>Simple demo shop layout.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Help</h4>
+          <a href="#">Support</a>
+          <a href="#">Shipping</a>
+        </div>
+        <div class="footer-col">
+          <h4>Newsletter</h4>
+          <form class="newsletter" onsubmit="return false">
+            <input type="email" placeholder="Your email">
+            <button class="btn" type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 Shop Demo</div>
+    </div>
+  </footer>
+
+  <button id="scrollTop" title="Scroll to top"></button>
+  <script src="script.js" defer></script>
+</body>
+</html>
